@@ -1,0 +1,32 @@
+{
+    "name": "cst816d",
+    "version": "0.1.0",
+    "description": "An Arduino library for the cst816d capacitive touchscreen IC.",
+    "keywords": "cst816d, touchscreen",
+    "repository":
+    {
+      "type": "git",
+      "url": "https://github.com/WanderROS/cst816d.git"
+    },
+    "authors":
+    [
+      {
+        "name": "Maxime ANDRÉ",
+        "email": "maxime.andre1986@gmail.com",
+        "url": "https://github.com/WanderROS"
+      }
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/WanderROS/cst816d",
+    "dependencies": {
+    },
+    "frameworks": ["arduino"],
+    "platforms": "*",
+    "examples": [
+        {
+            "name": "esp32_dev_module",
+            "base": "examples/esp32_dev_module",
+            "files": ["esp32_dev_module"]
+        }
+    ]
+  }
